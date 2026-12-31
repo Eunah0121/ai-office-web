@@ -373,7 +373,12 @@
     SECTIONS.forEach(function (section, index) {
       parts.push(renderSection(section));
       // 2분할 핵심 버튼은 첫 번째 섹션(이번 달 검증 템) 바로 아래에 놓입니다.
-      if (index === 0) { parts.push(renderSplit()); }
+      if (index === 0) {
+        parts.push(renderSplit());
+        if (typeof AFFILIATE_NOTICE !== "undefined" && AFFILIATE_NOTICE) {
+          parts.push('<p class="affiliate-note" role="note">' + esc(AFFILIATE_NOTICE) + '</p>');
+        }
+      }
     });
     host.innerHTML = parts.join("");
   }

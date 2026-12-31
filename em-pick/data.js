@@ -60,6 +60,10 @@ const SPLIT_BUTTONS = [
   }
 ];
 
+/* ---------- 3-1. 대가성 고지 한 줄 (토스쇼핑 쉐어링크 필수 문구) ----------
+   페이지 상단(2분할 버튼 아래)에 한 줄로 표시됩니다. */
+const AFFILIATE_NOTICE = "✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.";
+
 /* ---------- 4. 카테고리 섹션 ----------
    SECTIONS[0] 은 프로필 바로 아래에,
    나머지 섹션은 2분할 버튼 아래에 차례로 나옵니다. */
@@ -136,6 +140,36 @@ const SECTIONS = [
     subtitle: "홈랩 · 공부 도구와 자료",
     items: [
       {
+        id: "brother-pt-p300bt",
+        type: "link",
+        title: "브라더 PT-P300BT",
+        tag: "라벨프린터",
+        emoji: "🏷️",
+        tint: "sage",
+        href: "https://toss.shopping/_m/BWABwXZn",
+        badge: "토스쇼핑"
+      },
+      {
+        id: "canon-mg3090",
+        type: "link",
+        title: "캐논 MG3090",
+        tag: "복합기",
+        emoji: "🖨️",
+        tint: "sand",
+        href: "https://toss.shopping/_m/jo5yI6v",
+        badge: "토스쇼핑"
+      },
+      {
+        id: "peripage-a40",
+        type: "link",
+        title: "페리페이지 A40",
+        tag: "휴대프린터",
+        emoji: "📄",
+        tint: "terra",
+        href: "https://toss.shopping/_m/fyN7yik9",
+        badge: "토스쇼핑"
+      },
+      {
         id: "math-checklist",
         type: "soon",
         title: "5세 사고력수학 체크표",
@@ -147,12 +181,50 @@ const SECTIONS = [
       { id: "books-slot-1", type: "slot" },
       { id: "books-slot-2", type: "slot" }
     ]
+  },
+  {
+    id: "picks",
+    title: "추천템",
+    subtitle: "놀이 · 사고력 보드게임",
+    items: [
+      {
+        id: "haligali-junior",
+        type: "link",
+        title: "아미고 할리갈리 주니어 한글판",
+        tag: "보드게임",
+        emoji: "🔔",
+        tint: "blush",
+        href: "https://toss.shopping/_m/1Edxo43",
+        badge: "토스쇼핑"
+      },
+      {
+        id: "chilgyo-wood",
+        type: "link",
+        title: "원목 칠교놀이",
+        tag: "도형놀이",
+        emoji: "🧩",
+        tint: "mist",
+        href: "https://toss.shopping/_m/dzMWfbyf",
+        badge: "토스쇼핑"
+      },
+      {
+        id: "doble-friends",
+        type: "link",
+        title: "도블 보드게임 정식한글판 프렌즈",
+        tag: "보드게임",
+        emoji: "🃏",
+        tint: "sage",
+        href: "https://toss.shopping/_m/l8qCDBJB",
+        badge: "토스쇼핑"
+      }
+    ]
   }
 ];
 
 /* ---------- 5. 하단 대가성 문구 (필수) ---------- */
 const DISCLOSURE = [
-  "일부 상품 링크는 토스쇼핑 쉐어링크·네이버 쇼핑커넥트 활동의 일환으로, 일정액의 수수료를 제공받습니다."
+  "✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "일부 상품 링크는 네이버 쇼핑커넥트 활동의 일환으로, 일정액의 수수료를 제공받습니다."
   // ▼ 쿠팡 파트너스 추후 가입 시 아래 주석을 풀어 한 줄 추가하세요.
   // "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
 ];
