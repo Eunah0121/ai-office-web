@@ -216,6 +216,46 @@ const SECTIONS = [
         tint: "sage",
         href: "https://toss.shopping/_m/l8qCDBJB",
         badge: "토스쇼핑"
+      },
+      {
+        id: "looping-louie",
+        type: "link",
+        title: "루핑루이",
+        tag: "액션게임",
+        emoji: "✈️",
+        tint: "terra",
+        href: "https://toss.shopping/_m/N34uCCHc",
+        badge: "토스쇼핑"
+      },
+      {
+        id: "ubongo-mini-pokemon",
+        type: "link",
+        title: "우봉고 미니 포켓몬",
+        tag: "도형퍼즐",
+        emoji: "🧩",
+        tint: "sand",
+        href: "https://toss.shopping/_m/ncSyphcu",
+        badge: "토스쇼핑"
+      },
+      {
+        id: "tumbling-monkey",
+        type: "link",
+        title: "텀블링몽키",
+        tag: "보드게임",
+        emoji: "🐒",
+        tint: "blush",
+        href: "https://toss.shopping/_m/rOENOku6",
+        badge: "토스쇼핑"
+      },
+      {
+        id: "funny-bunny",
+        type: "link",
+        title: "퍼니버니",
+        tag: "보드게임",
+        emoji: "🐰",
+        tint: "mist",
+        href: "https://toss.shopping/_m/b9QYyFF7",
+        badge: "토스쇼핑"
       }
     ]
   }
