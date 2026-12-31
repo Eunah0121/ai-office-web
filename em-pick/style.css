@@ -226,36 +226,6 @@ a { color: inherit; }
 }
 .profile-intro p { margin: 0; }
 
-.profile-inquiry {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 5px;
-  margin-top: 12px;
-}
-
-.inquiry-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  min-height: var(--tap);
-  padding: 0 18px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: var(--paper);
-  color: var(--sage);
-  font-size: 13px;
-  font-weight: 800;
-  text-decoration: none;
-  box-shadow: var(--shadow-xs);
-  transition: transform 0.12s ease, box-shadow 0.2s ease;
-  -webkit-tap-highlight-color: transparent;
-}
-.inquiry-link:active { transform: scale(0.97); }
-.inquiry-link svg { flex: 0 0 auto; color: var(--terra); }
-
-.inquiry-note { font-size: 11px; color: var(--muted); }
-
 /* ---------- 섹션 공통 ---------- */
 .section { margin-top: 30px; }
 
@@ -485,121 +455,6 @@ a { color: inherit; }
   letter-spacing: 0.02em;
 }
 
-/* ---------- 브랜드 · 협업 안내 카드 (info) ---------- */
-.info-card {
-  position: relative;
-  width: 100%;
-  overflow: hidden;
-  padding: 18px 16px 16px 20px;
-  border: 1px solid var(--line-soft);
-  border-radius: 20px;
-  background: var(--paper);
-  box-shadow: var(--shadow-card);
-}
-.info-card::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0;
-  bottom: 0;
-  width: 4px;
-  background: linear-gradient(180deg, var(--sage), var(--terra));
-}
-
-.info-head {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-.info-emoji {
-  flex: 0 0 auto;
-  width: 46px;
-  height: 46px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 14px;
-  background: var(--sage-soft);
-  font-size: 22px;
-  line-height: 1;
-}
-.info-eyebrow {
-  margin: 0;
-  color: var(--terra);
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.16em;
-}
-.info-title {
-  margin: 2px 0 0;
-  color: var(--ink);
-  font-size: 16px;
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  line-height: 1.35;
-}
-
-.info-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 12px;
-}
-
-.info-lines {
-  list-style: none;
-  margin: 12px 0 0;
-  padding: 0;
-  display: grid;
-  gap: 6px;
-}
-.info-lines li {
-  position: relative;
-  padding-left: 14px;
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.55;
-  word-break: keep-all;
-}
-.info-lines li::before {
-  content: "";
-  position: absolute;
-  left: 2px;
-  top: 0.62em;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--terra);
-  opacity: 0.75;
-}
-
-.info-cta-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px 12px;
-  margin-top: 16px;
-}
-.info-cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-height: var(--tap);
-  padding: 0 16px;
-  border-radius: 999px;
-  background: var(--sage);
-  color: #FBF8F3;
-  font-size: 13px;
-  font-weight: 800;
-  text-decoration: none;
-  box-shadow: 0 10px 20px -12px rgba(38, 77, 67, 0.6);
-  transition: transform 0.12s ease, background-color 0.15s ease;
-  -webkit-tap-highlight-color: transparent;
-}
-.info-cta:active { transform: scale(0.97); }
-.info-cta-arrow { transition: transform 0.15s ease; }
-.info-note { font-size: 11px; color: var(--muted); }
-
 /* ---------- 2분할 핵심 버튼 ---------- */
 .split {
   display: grid;
@@ -694,11 +549,9 @@ a { color: inherit; }
     box-shadow: var(--shadow-card-hover);
   }
   .share-btn:hover { background: #FFFDF9; }
-  .inquiry-link:hover { box-shadow: 0 4px 12px -6px rgba(38, 77, 67, 0.25); }
   .cta-banner:hover .cta-chevron,
   .card:hover .card-arrow { transform: translateX(3px); }
   .split-btn:hover { transform: translateY(-2px); }
-  .info-cta:hover .info-cta-arrow { transform: translateX(3px); }
 }
 
 /* ---------- PC (넉넉한 중앙 컬럼) ---------- */
@@ -722,7 +575,6 @@ a { color: inherit; }
   .card-wide .card-thumb { flex-basis: 112px; width: 112px; }
   .card-wide .card-title { font-size: 16px; }
   .split-btn { min-height: 64px; font-size: 15.5px; }
-  .info-card { padding: 22px 22px 20px 26px; }
 }
 
 /* ---------- 아주 좁은 화면 안전장치 ---------- */

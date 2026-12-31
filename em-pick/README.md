@@ -36,7 +36,7 @@ python3 -m http.server 8000
 ```js
 {
   id: "my-item",             // 고유 id (영문·숫자·하이픈)
-  type: "link",              // link | soon | sample | slot | info
+  type: "link",              // link | soon | sample | slot
   title: "상품 이름",         // 카드 제목
   tag: "놀이템",              // 한 단어 태그 pill
   emoji: "🧸",               // 썸네일 자리에 들어갈 이모지
@@ -53,16 +53,15 @@ python3 -m http.server 8000
 - **가로 전체 폭 카드**: 카드에 `wide: true` 추가 (지금의 "블로그 대표글 모음")
 - **상단 CTA 배너**: `HERO_CTA` 의 `label · href`
 - **2분할 버튼**: `SPLIT_BUTTONS` 의 `emoji · label · href · theme(sage|terra)`
-- **프로필·협업 문의 링크**: `PROFILE.inquiry.href`, 협업 카드의 `href` (기본값: 스레드 DM `https://www.threads.com/@studyingmomem`)
 
 ### 유입(UTM) 링크 예시
 
 스레드·인스타·블로그 바이오 링크에 붙여 어디서 들어왔는지 기록합니다.
 
 ```
-https://<아이디>.github.io/em-pick/?from=thread&utm_source=threads&utm_medium=social&utm_content=link_in_bio
-https://<아이디>.github.io/em-pick/?from=insta&utm_source=instagram&utm_medium=social&utm_content=link_in_bio
-https://<아이디>.github.io/em-pick/?from=blog&utm_source=naver_blog&utm_medium=referral
+https://eunah0121.github.io/ai-office-web/em-pick/?from=thread&utm_source=threads&utm_medium=social&utm_content=link_in_bio
+https://eunah0121.github.io/ai-office-web/em-pick/?from=insta&utm_source=instagram&utm_medium=social&utm_content=link_in_bio
+https://eunah0121.github.io/ai-office-web/em-pick/?from=blog&utm_source=naver_blog&utm_medium=referral
 ```
 
 - 유입 정보와 카드 클릭은 브라우저 `localStorage` 에 저장됩니다 (`em_pick.attribution.v1`, `em_pick.clicks.v1`).
@@ -74,7 +73,6 @@ https://<아이디>.github.io/em-pick/?from=blog&utm_source=naver_blog&utm_mediu
 
 ## 4. 게시 전 체크리스트
 
-- [x] 문의 채널을 스레드 DM(`https://www.threads.com/@studyingmomem`)으로 연결 — 연락처 비공개
 - [x] 개인정보 0건 확인 — 실명·아이 이름·거주지·연락처·생일·계좌/카드번호가 파일에 없는지
 - [ ] 카드 링크 4개(6색 모자 고민해결소 / 토이킹덤 / 네이버 PICK / 블로그) 실제 열리는지 클릭 확인
 - [ ] 스레드·인스타 바이오에는 **UTM 붙인 링크**로 교체
@@ -86,9 +84,9 @@ https://<아이디>.github.io/em-pick/?from=blog&utm_source=naver_blog&utm_mediu
 
 ## 공개 주소
 
-- 사이트: https://eunah0121.github.io/em-pick/
-- 저장소: https://github.com/Eunah0121/em-pick
-- 스레드 바이오용: https://eunah0121.github.io/em-pick/?from=thread&utm_source=threads
+- 사이트: https://eunah0121.github.io/ai-office-web/em-pick/
+- 저장소: https://github.com/Eunah0121/ai-office-web (`em-pick/` 폴더)
+- 스레드 바이오용: https://eunah0121.github.io/ai-office-web/em-pick/?from=thread&utm_source=threads
 
 ---
 

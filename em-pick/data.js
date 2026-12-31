@@ -21,7 +21,6 @@
      soon   : 준비중 카드 (링크 없음, badge "준비중" 추천)
      sample : 샘플 카드 (링크 없음)
      slot   : 점선 "추가 예정" 빈 카드
-     info   : 전체 폭 안내 카드 (협업 문의 등 — tags, lines, ctaLabel, note 사용)
    ========================================================= */
 
 /* ---------- 1. 프로필 ---------- */
@@ -32,13 +31,7 @@ const PROFILE = {
   intro: [
     "워킹맘의 교육·AI·살림 의사결정 아카이브",
     "직접 써 보고 비교한 것만 모읍니다."
-  ],
-  inquiry: {
-    label: "브랜드·협업 문의",
-    // 문의는 스레드 DM · 블로그 댓글로 받습니다
-    href: "https://www.threads.com/@studyingmomem",
-    note: "스레드 DM · 블로그 댓글로 편하게 문의해 주세요"
-  }
+  ]
 };
 
 /* ---------- 2. 상단 고정 CTA 배너 (1개) ---------- */
@@ -153,27 +146,6 @@ const SECTIONS = [
       },
       { id: "books-slot-1", type: "slot" },
       { id: "books-slot-2", type: "slot" }
-    ]
-  },
-  {
-    id: "collab",
-    title: "브랜드 · 협업 문의",
-    subtitle: "함께할 브랜드를 기다립니다",
-    items: [
-      {
-        id: "collab-card",
-        type: "info",
-        emoji: "🤝",
-        title: "브랜드 · 협업 안내",
-        tags: ["교육", "홈랩", "워킹맘 효율"],
-        lines: [
-          "교육 · 홈랩 · 워킹맘 효율 카테고리",
-          "3개월 클릭 · 전환 리포트 제공 예정"
-        ],
-        ctaLabel: "스레드 DM으로 문의",
-        href: "https://www.threads.com/@studyingmomem",
-        note: "스레드 DM · 블로그 댓글로 편하게 문의해 주세요"
-      }
     ]
   }
 ];

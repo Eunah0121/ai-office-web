@@ -224,22 +224,12 @@
 
     var p = (typeof PROFILE !== "undefined") ? PROFILE : {};
     var intro = Array.isArray(p.intro) ? p.intro : [];
-    var inquiry = p.inquiry || {};
 
     var html = [
       '<div class="avatar">', avatarSvg(p.monogram || "EM"), '</div>',
       '<h1 class="profile-title" id="profile-title">', esc(p.title || "EM PICK"), '</h1>',
       '<div class="profile-intro">',
       intro.map(function (line) { return "<p>" + esc(line) + "</p>"; }).join(""),
-      '</div>',
-      '<div class="profile-inquiry">',
-      '<a class="inquiry-link" href="', esc(inquiry.href || "https://www.threads.com/@studyingmomem"),
-      '" target="_blank" rel="noopener noreferrer" data-track-id="profile-inquiry" data-track-title="', esc(inquiry.label || "브랜드·협업 문의"),
-      '" data-track-section="profile">',
-      '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">',
-      '<path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.3 8.7 8.7 0 0 1-3.8-.9L3 20l1.2-4.3a8 8 0 0 1-1.2-4.2A8.4 8.4 0 0 1 11.5 3.2 8.4 8.4 0 0 1 21 11.5z"></path></svg>',
-      '<span>', esc(inquiry.label || "브랜드·협업 문의"), '</span></a>',
-      (inquiry.note ? '<span class="inquiry-note">' + esc(inquiry.note) + '</span>' : ''),
       '</div>'
     ].join("");
 
@@ -289,38 +279,6 @@
         '<div class="card card-slot" role="note" aria-label="추가 예정">',
         '<span class="slot-plus" aria-hidden="true">＋</span>',
         '<span class="slot-text">추가 예정</span>',
-        '</div>',
-        '</li>'
-      ].join("");
-    }
-
-    if (type === "info") {
-      var tags = Array.isArray(item.tags) ? item.tags : [];
-      var lines = Array.isArray(item.lines) ? item.lines : [];
-      return [
-        '<li class="cell cell-wide">',
-        '<div class="info-card">',
-        '<div class="info-head">',
-        '<span class="info-emoji" aria-hidden="true">', esc(item.emoji || "🤝"), '</span>',
-        '<div>',
-        '<p class="info-eyebrow">BRAND &amp; COLLAB</p>',
-        '<h3 class="info-title">', esc(item.title), '</h3>',
-        '</div>',
-        '</div>',
-        tags.length ? '<div class="info-tags">' + tags.map(function (t) {
-          return '<span class="tag">' + esc(t) + '</span>';
-        }).join("") + '</div>' : '',
-        '<ul class="info-lines">' + lines.map(function (line) {
-          return '<li>' + esc(line) + '</li>';
-        }).join("") + '</ul>',
-        '<div class="info-cta-row">',
-        '<a class="info-cta" href="', esc(item.href || "#"), '" target="_blank" rel="noopener noreferrer"',
-        trackAttrs(item, sectionId), '>',
-        '<span>', esc(item.ctaLabel || "문의하기"), '</span>',
-        '<span class="info-cta-arrow" aria-hidden="true">→</span>',
-        '</a>',
-        (item.note ? '<span class="info-note">' + esc(item.note) + '</span>' : ''),
-        '</div>',
         '</div>',
         '</li>'
       ].join("");
