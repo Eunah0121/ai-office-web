@@ -190,7 +190,7 @@ const SECTIONS = [
       {
         id: "haligali-junior",
         type: "link",
-        title: "아미고 할리갈리 주니어 한글판",
+        title: "할리갈리 주니어",
         tag: "보드게임",
         emoji: "🔔",
         tint: "blush",
@@ -210,7 +210,7 @@ const SECTIONS = [
       {
         id: "doble-friends",
         type: "link",
-        title: "도블 보드게임 정식한글판 프렌즈",
+        title: "도블 보드게임 프렌즈",
         tag: "보드게임",
         emoji: "🃏",
         tint: "sage",
