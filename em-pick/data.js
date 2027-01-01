@@ -256,6 +256,16 @@ const SECTIONS = [
         tint: "mist",
         href: "https://toss.shopping/_m/b9QYyFF7",
         badge: "토스쇼핑"
+      },
+      {
+        id: "baby-shark-rollercoaster",
+        type: "link",
+        title: "아기상어 롤러코스터",
+        tag: "자석큐브",
+        emoji: "🎢",
+        tint: "sage",
+        href: "https://toss.shopping/_m/b7KX30yB",
+        badge: "토스쇼핑"
       }
     ]
   }
